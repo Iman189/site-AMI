@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À propos de l'AMI</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background-color: #f5f2eb;
+            color: #333;
+            margin: 0;
+        }
+
+        /* HEADER */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #7A1E1E;
+            padding: 10px;
+            color: white;
+        }
+
+        header img {
+            width: 150px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 40px;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-weight: 600;
+        }
+
+        /* TITRE */
+        h1 {
+            text-align: center;
+            color: #7A1E1E;
+            margin-top: 40px;
+            text-decoration: none !important;
+        }
+
+        /* CONTENU — VERSION PRO */
+        .contenu {
+            width: 75%;
+            margin: 40px auto;
+            font-size: 1.15em;
+            line-height: 1.8em;
+            color: #333;
+            text-align: left; /* ALIGNEMENT PRO */
+        }
+
+        .contenu p {
+            margin-bottom: 25px;
+        }
+
+        .contenu a {
+            color: #7A1E1E;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .contenu a:hover {
+            text-decoration: underline;
+        }
+
+        .image-conference {
+            width: 80%;
+            margin: 25px auto;
+            display: block;
+            border-radius: 8px;
+        }
+
+        /* FOOTER */
+        .footer {
+            padding: 20px;
+            background-color: #7A1E1E;
+            text-align: center;
+            color: white;
+            margin-top: 80px;
+        }
+
+        .footer a {
+            margin-right: 10px;
+            text-decoration: none;
+            color: white;
+            font-weight: 600;
+        }
+
+        .footer a::after {
+            content: '|';
+            margin-left: 10px;
+            color: white;
+        }
+
+        .footer a:last-child::after {
+            content: '';
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <a href="acceuil.html">
+
+    </a>
+    <nav>
+        <ul>
+            <li><a href="acceuil.html">Accueil</a></li>
+            <li><a href="àpropos.html">À propos d'AMI</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- DEUXIÈME MENU -->
+<header>
+    <nav>
+        <ul>
+            <li><a href="maroc.html">Le Maroc terre de contrastes</a></li>
+            <li><a href="semaines.html">Les semaines thématiques</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- TITRE -->
+<h1>À propos de l’AMI</h1>
+
+<!-- CONTENU -->
+<div class="contenu">
+
+    <p>
+        L’Association Marocaine de l’Interdisciplinarité (AMI) est une structure émergente engagée dans la 
+        promotion de la recherche, de l’innovation et de la collaboration scientifique au Maroc.
+    </p>
+
+    <p>
+        L’AMI s’est fait connaître en organisant la conférence internationale 
+        <strong>WCCS26</strong>, un événement majeur consacré aux systèmes complexes et aux sciences interdisciplinaires.
+        Le site officiel de la conférence est accessible ici :
+        <br>
+        <a href="https://wccs-conference.org/wccs26/" target="_blank">
+            https://wccs-conference.org/wccs26/
+        </a>
+    </p>
+
+    <p>
+        La prochaine édition de la conférence se tiendra du 
+        <strong>20 au 22 avril 2026</strong> à la 
+        <strong>Mohammed VI Polytechnic University</strong>, située à 
+        <strong>Ben Guerir – Marrakech, Maroc</strong>.
+    </p>
+
+    <img 
+        src="https://www.archidatum.com/media/8810/universite_mohammed_vi_polytecnique_benguerir_morocco_ricardo_bofill_taller_de_arquitectura_20.jpg" 
+        alt="Université Mohammed VI Polytechnique" 
+        class="image-conference"
+    >
+
+    <p>
+        Forte de cette expérience, l’AMI élargit aujourd’hui son champ d’action en développant un nouveau 
+        programme : les <strong>Semaines Culturelles et Patrimoniales du Maroc</strong>.
+    </p>
+
+    <p>
+        Ce projet vise à offrir aux étudiants, chercheurs et visiteurs internationaux une immersion unique 
+        mêlant culture, patrimoine, sciences et découverte du territoire marocain.
+    </p>
+
+    <p>
+        L’AMI ambitionne de devenir un acteur de référence dans la diffusion de la culture scientifique 
+        et la valorisation du patrimoine marocain à travers des événements éducatifs, interdisciplinaires 
+        et ouverts au monde.
+    </p>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    <div class="footer-links">
+        <a href="àpropos.html">À propos</a>
+        <a href="contact.html">Contact</a>
+    </div>
+    <div>
+        &copy; 2025 AMI – Tous droits réservés
+    </div>
+</div>
+
+</body>
+</html>
